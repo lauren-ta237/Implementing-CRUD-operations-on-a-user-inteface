@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Blog CRUD App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- LEFT: FORM -->
+    <div class="form-panel">
+      <h2>Create / Edit Blog Post</h2>
+
+      <form id="postForm">
+        <input type="hidden" id="postId" />
+
+        <label>
+          Title
+          <input type="text" id="title" required />
+        </label>
+
+        <label>
+          Content
+          <textarea id="content" required></textarea>
+        </label>
+
+        <label>
+          User ID
+          <input type="number" id="userId" required />
+        </label>
+
+        <button type="submit">Save Post</button>
+      </form>
+      <div id="message" aria-live="polite"></div>
+      <div id="loading" style="display:none">Loading...</div>
+    </div>
+
+    
+
+
+    <!-- RIGHT: POSTS -->
+    <div class="posts-panel">
+      <h2>Blog Posts</h2>
+
+      <div id="postsContainer">
+
+        <!-- Sample Post 1 -->
+        <div class="post">
+          <h3>Getting Started with JavaScript</h3>
+          <p>JavaScript is a powerful language used to create dynamic web applications.</p>
+          <small>User ID: 1</small>
+          <div class="post-actions">
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </div>
+        </div>
+
+        <!-- Sample Post 2 -->
+        <div class="post">
+          <h3>Understanding CSS Flexbox</h3>
+          <p>Flexbox makes it easy to design flexible and responsive layouts.</p>
+          <small>User ID: 2</small>
+          <div class="post-actions">
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </div>
+        </div>
+
+        <!-- Sample Post 3 -->
+        <div class="post">
+          <h3>HTML Basics for Beginners</h3>
+          <p>HTML provides the structure of web pages using simple tags.</p>
+          <small>User ID: 3</small>
+          <div class="post-actions">
+            <button class="edit-btn">Edit</button>
+            <button class="delete-btn">Delete</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
